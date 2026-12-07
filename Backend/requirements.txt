@@ -1,0 +1,10 @@
+flask
+flask-cors
+pymongo
+dnspython
+python-dotenv
+scikit-learn
+pandas
+numpy
+joblib
+gunicorn
