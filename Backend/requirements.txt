@@ -1,10 +1,11 @@
-flask
-flask-cors
+fastapi
+uvicorn
+motor
 pymongo
 dnspython
 python-dotenv
-scikit-learn
+scikit-learn==1.7.2
 pandas
 numpy
 joblib
-gunicorn
+pydantic
