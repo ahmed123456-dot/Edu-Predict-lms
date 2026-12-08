@@ -34,8 +34,7 @@ export const Teacher_Profile = () => {
 
   const handleLogout = async () => {
     try {
-      await axios.post("https://edu-predictbackend.vercel.app
-/api/Notification/", {
+      await axios.post("https://edu-predict-backend.vercel.app/api/Notification/", {
         teacher_id: teacher.id,
         category: teacher.Category,
         message: `${teacher.Name} logged out successfully`

@@ -14,8 +14,7 @@ export const UserLogin=() => {
     setMsg('');
 
     try {
-      const res = await fetch("https://edu-predictbackend.vercel.app
-/api/login", {
+      const res = await fetch("https://edu-predict-backend.vercel.app/api/login", {
         method: "POST",
         headers: {
           "Content-Type": "application/json"
@@ -39,8 +38,7 @@ export const UserLogin=() => {
       sessionStorage.setItem("age", age);
       sessionStorage.setItem("status", status);
 
-      await fetch("https://edu-predictbackend.vercel.app
-/api/Notification", {
+      await fetch("https://edu-predict-backend.vercel.app/api/Notification", {
         method: "POST",
         headers: {
           "Content-Type": "application/json"

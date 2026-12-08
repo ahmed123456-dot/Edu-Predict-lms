@@ -78,8 +78,7 @@ const TeacherPredictions = () => {
     };
 
     try {
-      const response = await fetch("https://edu-predictbackend.vercel.app
-/api/prediction/", {
+      const response = await fetch("https://edu-predict-backend.vercel.app/api/prediction/", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(sendData)

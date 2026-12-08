@@ -45,8 +45,7 @@ const StudentNotification = () => {
   useEffect(() => {
     const fetchNotifications = async () => {
       try {
-        const res = await fetch("https://edu-predictbackend.vercel.app
-/api/Notifications");
+        const res = await fetch("https://edu-predict-backend.vercel.app/api/Notifications");
         const data = await res.json();
         let allNotifications = data.Notifications || [];
 
@@ -121,8 +120,7 @@ const StudentNotification = () => {
   const handleDelete = async (id) => {
     setDeletingId(id);
     try {
-      const res = await fetch(`https://edu-predictbackend.vercel.app
-/api/Notifications/${id}`, {
+      const res = await fetch(`https://edu-predict-backend.vercel.app/api/Notifications/${id}`, {
         method: 'DELETE'
       });
       

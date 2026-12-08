@@ -144,8 +144,7 @@ useEffect(() => {
       setDoneLectureId(data.completion._id); // store completion id
 
       // Send notification
-      await axios.post("https://edu-predictbackend.vercel.app
-/api/Notification/", {
+      await axios.post("https://edu-predict-backend.vercel.app/api/Notification/", {
         user_id: user.id,
         category: user.category,
         teacher_id: lecture.Teacher_ID,
