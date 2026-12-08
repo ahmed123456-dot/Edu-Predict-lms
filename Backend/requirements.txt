@@ -10,3 +10,8 @@ numpy
 joblib
 pydantic
 email-validator
+passlib[bcrypt]
+bcrypt==4.0.1
+python-jose[cryptography]
+pyjwt
+python-multipart
