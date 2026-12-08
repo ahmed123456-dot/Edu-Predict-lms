@@ -33,7 +33,7 @@ const TeacherNotification = () => {
   useEffect(() => {
     const fetchNotifications = async () => {
       try {
-        const res = await axios.get("https://edu-predict-backend.vercel.app
+        const res = await axios.get("https://edu-predictbackend.vercel.app
 /api/Notifications");
         let allNotifications = res.data.Notifications || [];
 
@@ -59,7 +59,7 @@ const TeacherNotification = () => {
   const handleDelete = async (id) => {
     setDeletingId(id);
     try {
-      await axios.delete(`https://edu-predict-backend.vercel.app
+      await axios.delete(`https://edu-predictbackend.vercel.app
 /api/Notifications/${id}`);
       setNotifications((prev) => prev.filter((notif) => notif._id !== id));
     } catch (err) {

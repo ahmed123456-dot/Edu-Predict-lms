@@ -43,7 +43,7 @@ export const AdminPredictionHistory = () => {
 
         const fetchPredictions = async () => {
             try {
-                const res = await fetch("https://edu-predict-backend.vercel.app
+                const res = await fetch("https://edu-predictbackend.vercel.app
 /api/prediction");
                 const data = await res.json();
                 const all = data.Predictions || [];

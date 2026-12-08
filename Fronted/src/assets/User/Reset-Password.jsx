@@ -30,7 +30,7 @@ export default function Reset_Password() {
     setMsg('');
 
     try {
-      const res = await fetch("https://edu-predict-backend.vercel.app
+      const res = await fetch("https://edu-predictbackend.vercel.app
 /api/reset-password", {
         method: "POST",
         headers: {

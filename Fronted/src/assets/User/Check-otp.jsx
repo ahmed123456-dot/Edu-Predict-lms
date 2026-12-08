@@ -18,7 +18,7 @@ const Check_Otp = () => {
     setMsg("");
 
     try {
-      const res = await fetch("https://edu-predict-backend.vercel.app
+      const res = await fetch("https://edu-predictbackend.vercel.app
 /api/verify-otp", {
         method: "POST",
         headers: {

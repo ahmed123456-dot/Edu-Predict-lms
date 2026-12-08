@@ -15,7 +15,7 @@ export default function ForgotPass() {
     setLoading(true);
 
     try {
-      const res = await fetch("https://edu-predict-backend.vercel.app
+      const res = await fetch("https://edu-predictbackend.vercel.app
 /api/forgot-password", {
         method: "POST",
         headers: {

@@ -83,7 +83,7 @@ const handleSubmit = async (e) => {
 
 
   try {
-    const res = await fetch("https://edu-predict-backend.vercel.app
+    const res = await fetch("https://edu-predictbackend.vercel.app
 /api/signup", {
       method: "POST",
       headers: { "Content-Type": "application/json" },

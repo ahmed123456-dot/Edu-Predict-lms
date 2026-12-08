@@ -32,7 +32,7 @@ export const User_Profile = () => {
 
   const handleLogout = async () => {
     try {
-      await axios.post("https://edu-predict-backend.vercel.app
+      await axios.post("https://edu-predictbackend.vercel.app
 /api/Notification/", {
         user_id: user.id,
         category: user.category,
