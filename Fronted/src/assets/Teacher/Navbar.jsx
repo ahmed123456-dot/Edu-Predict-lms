@@ -38,7 +38,8 @@ export const Navbar = () => {
   useEffect(() => {
   const fetchNotifications = async () => {
     try {
-      const res = await axios.get("http://localhost:8000/api/Notifications");
+      const res = await axios.get("https://edu-predict-backend.vercel.app
+/api/Notifications");
 
       const allNotifications = 
         res.data.Notifications || 

@@ -45,7 +45,8 @@ export const StudentPredictionHistory = () => {
 
     const fetchPredictions = async () => {
       try {
-        const res = await fetch("http://localhost:8000/api/prediction");
+        const res = await fetch("https://edu-predict-backend.vercel.app
+/api/prediction");
         const data = await res.json();
         const all = data.Predictions || [];
 

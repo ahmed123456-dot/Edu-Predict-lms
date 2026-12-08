@@ -32,7 +32,8 @@ export const User_Profile = () => {
 
   const handleLogout = async () => {
     try {
-      await axios.post("http://localhost:8000/api/Notification/", {
+      await axios.post("https://edu-predict-backend.vercel.app
+/api/Notification/", {
         user_id: user.id,
         category: user.category,
         message: `${user.name} logged out successfully`

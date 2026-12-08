@@ -31,7 +31,8 @@ export const Navbar = () => {
     useEffect(() => {
         const fetchNotifications = async () => {
             try {
-                const res = await fetch("http://localhost:8000/api/Notifications");
+                const res = await fetch("https://edu-predict-backend.vercel.app
+/api/Notifications");
                 const data = await res.json();
                 let allNotifications = data.Notifications || [];
 

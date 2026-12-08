@@ -30,7 +30,8 @@ export default function Reset_Password() {
     setMsg('');
 
     try {
-      const res = await fetch("http://localhost:8000/api/reset-password", {
+      const res = await fetch("https://edu-predict-backend.vercel.app
+/api/reset-password", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

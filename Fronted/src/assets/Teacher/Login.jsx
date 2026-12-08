@@ -20,7 +20,8 @@ export const TeacherLogin = () => {
 
     try {
       const res = await axios.post(
-        "http://localhost:8000/api/teachers/login/",
+        "https://edu-predict-backend.vercel.app
+/api/teachers/login/",
         form
       );
 
@@ -37,7 +38,8 @@ export const TeacherLogin = () => {
       sessionStorage.setItem("role", session.role);
       sessionStorage.setItem("end_date", session.End_Date);
 
-      await axios.post("http://localhost:8000/api/Notification/", {
+      await axios.post("https://edu-predict-backend.vercel.app
+/api/Notification/", {
         teacher_id: session.id,
         category: session.Category,
         message: `${session.Name} logged in successfully`

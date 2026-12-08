@@ -84,7 +84,8 @@ export const AddLeacture = () => {
       setMsg("Lecture added successfully! 🎉");
       setMsgType("success");
 
-      await axios.post("http://localhost:8000/api/Notification/", {
+      await axios.post("https://edu-predict-backend.vercel.app
+/api/Notification/", {
         teacher_id: teacher.id,
         category: teacher.Category,
         message: `${teacher.Name} Upload the Lecture ${form.Title}`

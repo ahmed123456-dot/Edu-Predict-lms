@@ -110,7 +110,8 @@ export default function Feedback() {
             }
 
             // Send notification
-            await fetch("http://localhost:8000/api/Notification/", {
+            await fetch("https://edu-predict-backend.vercel.app
+/api/Notification/", {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
                 body: JSON.stringify({

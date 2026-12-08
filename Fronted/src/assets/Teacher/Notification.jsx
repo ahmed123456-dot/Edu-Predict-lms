@@ -33,7 +33,8 @@ const TeacherNotification = () => {
   useEffect(() => {
     const fetchNotifications = async () => {
       try {
-        const res = await axios.get("http://localhost:8000/api/Notifications");
+        const res = await axios.get("https://edu-predict-backend.vercel.app
+/api/Notifications");
         let allNotifications = res.data.Notifications || [];
 
         const filtered = allNotifications.filter(
@@ -58,7 +59,8 @@ const TeacherNotification = () => {
   const handleDelete = async (id) => {
     setDeletingId(id);
     try {
-      await axios.delete(`http://localhost:8000/api/Notifications/${id}`);
+      await axios.delete(`https://edu-predict-backend.vercel.app
+/api/Notifications/${id}`);
       setNotifications((prev) => prev.filter((notif) => notif._id !== id));
     } catch (err) {
       console.error("Error deleting notification:", err);
