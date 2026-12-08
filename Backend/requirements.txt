@@ -9,3 +9,4 @@ pandas
 numpy
 joblib
 pydantic
+email-validator
