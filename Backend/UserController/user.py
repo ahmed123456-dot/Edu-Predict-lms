@@ -40,13 +40,13 @@ async def signup(user: SignupUser):
 @router.post("/login")
 async def login(user: LoginUser):
     db_user = await db.users.find_one({"email": user.email})
-    
+
+    if not db_user:
+        raise HTTPException(status_code=401, detail="Invalid email or password")
+
     if not db_user:
         raise HTTPException(status_code=404, detail="No account found with this email. Please register first!")
 
-
-    if not verify_password(user.password, db_user["password"]):
-        raise HTTPException(status_code=401, detail="Invalid email or password")
 
     return {
         "id": str(db_user.get("_id")),

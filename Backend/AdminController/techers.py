@@ -23,7 +23,7 @@ def convert_dates(teacher_dict):
     return teacher_dict
 
 # CREATE TEACHER
-@router.post("/teachers/")
+@router.post("/teachers")
 async def create_teacher(teacher: Teacher):
 
     teacher_dict = teacher.model_dump()
