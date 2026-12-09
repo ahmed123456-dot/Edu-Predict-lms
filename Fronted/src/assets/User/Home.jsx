@@ -12,7 +12,7 @@ export const HomePage = () => {
 
     const fetchTeachers = async () => {
         try {
-            const res = await fetch("http://127.0.0.1:8000/api/teachers/");
+            const res = await fetch("https://edu-predict-backend.vercel.app/api/teachers/");
             const data = await res.json();
             setTeachers(data.teachers || []);
         } catch (err) {
@@ -24,7 +24,7 @@ export const HomePage = () => {
 
     const fetchUsers = async () => {
         try {
-            const res = await fetch("http://127.0.0.1:8000/api/users/");
+            const res = await fetch("https://edu-predict-backend.vercel.app/api/users/");
             const data = await res.json();
             setUsers(data.users || []);
         } catch (err) {

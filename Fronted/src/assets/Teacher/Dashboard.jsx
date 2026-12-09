@@ -43,7 +43,7 @@ const TeacherDashboard = () => {
       // ============================
       // Fetch ALL LECTURES for this teacher & category
       // ============================
-      const lecturesRes = await fetch(`http://127.0.0.1:8000/api/Teachers/Leacture/`);
+      const lecturesRes = await fetch(`https://edu-predict-backend.vercel.app/api/Teachers/Leacture/`);
       const lecturesData = await lecturesRes.json();
       const allLectures = lecturesData.Lectures || [];
 
@@ -55,7 +55,7 @@ const TeacherDashboard = () => {
       // ============================
       // Fetch COMPLETED LECTURES for this teacher
       // ============================
-      const completedRes = await fetch(`http://127.0.0.1:8000/api/Teachers/Leacture/complete/`);
+      const completedRes = await fetch(`https://edu-predict-backend.vercel.app/api/Teachers/Leacture/complete/`);
       const completedData = await completedRes.json();
       const completedLec = completedData.Completed || [];
       const filteredleccomplete = completedLec.filter(
@@ -66,7 +66,7 @@ const TeacherDashboard = () => {
       // ============================
       // Fetch STUDENTS filtered by category
       // ============================
-      const studentsRes = await fetch("http://127.0.0.1:8000/api/users/");
+      const studentsRes = await fetch("https://edu-predict-backend.vercel.app/api/users/");
       const studentsData = await studentsRes.json();
       const allStudents = studentsData.users || [];
       const filteredStu = allStudents.filter(stu => stu.category === category);

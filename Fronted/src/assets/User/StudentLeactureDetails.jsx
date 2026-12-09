@@ -49,7 +49,7 @@ export const StudentLeactureDetails = () => {
     const fetchLecture = async () => {
       try {
         const res = await fetch(
-          `http://127.0.0.1:8000/api/Teachers/Leacture/${id}`
+          `https://edu-predict-backend.vercel.app/api/Teachers/Leacture/${id}`
         );
         if (!res.ok) throw new Error("Lecture not found");
         const data = await res.json();
@@ -78,7 +78,7 @@ useEffect(() => {
 
     try {
       // Fetch all completions
-      const res = await fetch(`http://127.0.0.1:8000/api/Teachers/Leacture/complete/`);
+      const res = await fetch(`https://edu-predict-backend.vercel.app/api/Teachers/Leacture/complete/`);
       if (!res.ok) {
         console.error("Failed to fetch completion status");
         return;
@@ -126,7 +126,7 @@ useEffect(() => {
       };
 
       const res = await fetch(
-        "http://127.0.0.1:8000/api/Teachers/Leacture/complete/",
+        "https://edu-predict-backend.vercel.app/api/Teachers/Leacture/complete/",
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },

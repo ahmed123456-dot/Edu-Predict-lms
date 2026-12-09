@@ -24,7 +24,7 @@ export const LectureDetails = () => {
     const fetchLecture = async () => {
       try {
         const res = await fetch(
-          `http://127.0.0.1:8000/api/Teachers/Leacture/${id}`
+          `https://edu-predict-backend.vercel.app/api/Teachers/Leacture/${id}`
         );
         if (!res.ok) throw new Error("Lecture not found");
         const data = await res.json();
@@ -77,7 +77,7 @@ export const LectureDetails = () => {
     if (!confirmed) return;
 
     try {
-      const res = await fetch(`http://127.0.0.1:8000/api/Teachers/Lecture/${lecture._id}`, {
+      const res = await fetch(`https://edu-predict-backend.vercel.app/api/Teachers/Lecture/${lecture._id}`, {
         method: 'DELETE',
       });
       if (!res.ok) throw new Error('Failed to delete lecture');

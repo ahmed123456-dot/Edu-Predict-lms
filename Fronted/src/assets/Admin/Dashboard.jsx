@@ -26,8 +26,8 @@ const AdminDashboard = () => {
   const fetchData = async () => {
     try {
       const [usersRes, teachersRes] = await Promise.all([
-        fetch("http://127.0.0.1:8000/api/users/"),
-        fetch("http://127.0.0.1:8000/api/teachers/")
+        fetch("https://edu-predict-backend.vercel.app/api/users/"),
+        fetch("https://edu-predict-backend.vercel.app/api/teachers/")
       ]);
       
       const usersData = await usersRes.json();

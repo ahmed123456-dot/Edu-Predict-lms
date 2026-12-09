@@ -54,7 +54,7 @@ export const ContactUs = () => {
       await new Promise(resolve => setTimeout(resolve, 1500));
       
       // Here you would make your actual API call
-      // const res = await fetch("http://127.0.0.1:8000/api/contact/", {
+      // const res = await fetch("https://edu-predict-backend.vercel.app/api/contact/", {
       //   method: "POST",
       //   headers: { "Content-Type": "application/json" },
       //   body: JSON.stringify(formData)

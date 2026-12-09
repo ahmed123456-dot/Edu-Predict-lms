@@ -20,7 +20,7 @@ export const UserSignup=()=> {
   useEffect(() => {
     const fetchTeachers = async () => {
       try {
-        const res = await fetch("http://127.0.0.1:8000/api/teachers/");
+        const res = await fetch("https://edu-predict-backend.vercel.app/api/teachers/");
         const data = await res.json();
 
         const normalized = (data.teachers || []).map((t) => ({

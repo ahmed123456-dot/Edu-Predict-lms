@@ -13,7 +13,7 @@ export const Teachers = () => {
 
   const fetchTeachers = async () => {
     try {
-      const res = await fetch("http://127.0.0.1:8000/api/teachers/");
+      const res = await fetch("https://edu-predict-backend.vercel.app/api/teachers/");
       const data = await res.json();
       setTeachers(data.teachers || []);
     } catch (err) {
@@ -27,7 +27,7 @@ export const Teachers = () => {
     if (!window.confirm("Are you sure you want to delete this teacher?")) return;
 
     try {
-      const res = await fetch(`http://127.0.0.1:8000/api/teachers/${id}`, {
+      const res = await fetch(`https://edu-predict-backend.vercel.app/api/teachers/${id}`, {
         method: "DELETE",
       });
 

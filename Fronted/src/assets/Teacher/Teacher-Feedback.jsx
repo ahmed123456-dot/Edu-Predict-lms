@@ -53,7 +53,7 @@ export const TeacherFeedback = () => {
 
         const fetchFeedbacks = async () => {
             try {
-                const response = await fetch("http://127.0.0.1:8000/api/Feedback/");
+                const response = await fetch("https://edu-predict-backend.vercel.app/api/Feedback/");
                 if (!response.ok) throw new Error("Failed to fetch Feedbacks");
 
                 const data = await response.json();
@@ -77,7 +77,7 @@ export const TeacherFeedback = () => {
         if (!window.confirm("Are you sure you want to delete this feedback?")) return;
 
         try {
-            const res = await fetch(`http://127.0.0.1:8000/api/Feedback/${id}`, {
+            const res = await fetch(`https://edu-predict-backend.vercel.app/api/Feedback/${id}`, {
                 method: "DELETE",
             });
 

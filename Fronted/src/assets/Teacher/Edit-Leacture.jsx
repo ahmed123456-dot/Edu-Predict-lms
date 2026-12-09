@@ -25,7 +25,7 @@ export const Edit_Leacture = () => {
   useEffect(() => {
     const fetchLecture = async () => {
       try {
-        const res = await fetch(`http://127.0.0.1:8000/api/Teachers/Leacture/${id}`);
+        const res = await fetch(`https://edu-predict-backend.vercel.app/api/Teachers/Leacture/${id}`);
         if (!res.ok) throw new Error("Lecture not found");
 
         const data = await res.json();
@@ -58,7 +58,7 @@ export const Edit_Leacture = () => {
     console.log("Submitting form data:", form);
 
     try {
-      const res = await fetch(`http://127.0.0.1:8000/api/Teachers/Lecture/${id}`, {
+      const res = await fetch(`https://edu-predict-backend.vercel.app/api/Teachers/Lecture/${id}`, {
         method: "PUT",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(form),

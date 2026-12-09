@@ -21,7 +21,7 @@ export const EditTeachers =() => {
   useEffect(() => {
     const fetchTeacher = async () => {
       try {
-        const res = await fetch(`http://127.0.0.1:8000/api/teachers/${id}`);
+        const res = await fetch(`https://edu-predict-backend.vercel.app/api/teachers/${id}`);
         if (!res.ok) throw new Error("Teacher not found");
         const data = await res.json();
 
@@ -62,7 +62,7 @@ const handleUpdate = async () => {
   setMsg("");
 
   try {
-    const res = await fetch(`http://127.0.0.1:8000/api/teachers/${id}`, {
+    const res = await fetch(`https://edu-predict-backend.vercel.app/api/teachers/${id}`, {
       method: "PUT",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ Status, Description }),

@@ -43,7 +43,7 @@ export const AddTeachers = () => {
   setMsg('');
 
   try {
-    const response = await fetch('http://127.0.0.1:8000/api/teachers/', {
+    const response = await fetch('https://edu-predict-backend.vercel.app/api/teachers/', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',

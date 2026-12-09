@@ -127,7 +127,7 @@ export const StudentPredictionHistory = () => {
     if (!window.confirm("Are you sure you want to delete this lecture?")) return;
 
     try {
-      const response = await fetch(`http://127.0.0.1:8000/api/prediction/${id}`, {
+      const response = await fetch(`https://edu-predict-backend.vercel.app/api/prediction/${id}`, {
         method: "DELETE",
       });
 

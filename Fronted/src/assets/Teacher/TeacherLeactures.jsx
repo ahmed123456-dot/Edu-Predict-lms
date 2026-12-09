@@ -51,7 +51,7 @@ export const TeacherLeacture = () => {
   useEffect(() => {
     const fetchLectures = async () => {
       try {
-        const response = await fetch("http://127.0.0.1:8000/api/Teachers/Leacture/");
+        const response = await fetch("https://edu-predict-backend.vercel.app/api/Teachers/Leacture/");
         if (!response.ok) {
           throw new Error("Failed to fetch lectures");
         }
@@ -86,7 +86,7 @@ export const TeacherLeacture = () => {
     if (!window.confirm("Are you sure you want to delete this lecture?")) return;
 
     try {
-      const response = await fetch(`http://127.0.0.1:8000/api/Teachers/Lecture/${lectureId}`, {
+      const response = await fetch(`https://edu-predict-backend.vercel.app/api/Teachers/Lecture/${lectureId}`, {
         method: "DELETE",
       });
 

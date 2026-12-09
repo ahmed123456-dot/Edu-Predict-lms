@@ -35,7 +35,7 @@ export const StudentProgress = () => {
     const fetchProgress = async () => {
         try {
             /* ------------------ COMPLETED LECTURES ------------------ */
-            const completedRes = await fetch('http://127.0.0.1:8000/api/Teachers/Leacture/complete/');
+            const completedRes = await fetch('https://edu-predict-backend.vercel.app/api/Teachers/Leacture/complete/');
             const completedData = await completedRes.json();
 
             console.log("Completed API:", completedData);
@@ -64,7 +64,7 @@ export const StudentProgress = () => {
             setCompletedLectures(userCompleted);
 
             /* ---------------------- LECTURES LIST ---------------------- */
-            const lecturesRes = await fetch('http://127.0.0.1:8000/api/Teachers/Leacture/');
+            const lecturesRes = await fetch('https://edu-predict-backend.vercel.app/api/Teachers/Leacture/');
             const lecturesData = await lecturesRes.json();
 
             console.log("Lectures API:", lecturesData);

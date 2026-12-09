@@ -47,7 +47,7 @@ export const CategoryUsers = () => {
     setLoading(true);
 
     try {
-        const res = await fetch("http://127.0.0.1:8000/api/users/");
+        const res = await fetch("https://edu-predict-backend.vercel.app/api/users/");
         if (!res.ok) throw new Error("Failed to fetch users");
 
         const data = await res.json();
@@ -71,7 +71,7 @@ export const CategoryUsers = () => {
         if (!window.confirm("Are you sure you want to delete this user?")) return;
 
         try {
-            const res = await fetch(`http://127.0.0.1:8000/api/users/${id}`, {
+            const res = await fetch(`https://edu-predict-backend.vercel.app/api/users/${id}`, {
                 method: "DELETE",
             });
 

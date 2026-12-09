@@ -31,7 +31,7 @@ export const All_Lectures = () => {
     const fetchLectures = async () => {
       try {
         const response = await fetch(
-          "http://127.0.0.1:8000/api/Teachers/Leacture/"
+          "https://edu-predict-backend.vercel.app/api/Teachers/Leacture/"
         );
 
         if (!response.ok) {

@@ -16,7 +16,7 @@ export const YourTeacher = () => {
 
   const fetchTeachers = async (Category, Status) => {
     try {
-      const res = await fetch("http://127.0.0.1:8000/api/teachers/");
+      const res = await fetch("https://edu-predict-backend.vercel.app/api/teachers/");
       const data = await res.json();
       console.log("All teachers:", data.teachers);
 
